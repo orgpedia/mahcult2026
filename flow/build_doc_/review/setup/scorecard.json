@@ -1,0 +1,561 @@
+{
+ "dept": "mahcult2026",
+ "grs": 195,
+ "set_aside": 0,
+ "date": "2026-12-13",
+ "run": {
+  "listed": 195,
+  "to_read": 195,
+  "read": 195,
+  "set_aside": 0,
+  "failed": 0,
+  "excluded": 0,
+  "not_read": 0
+ },
+ "numbers": {
+  "GRs": {
+   "all": 195,
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": 195
+  },
+  "scans (a page with no text layer)": {
+   "all": 0.0,
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": 0.0
+  },
+  "legacy font or hidden text, read by OCR": {
+   "all": 0.0,
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": 0.0
+  },
+  "pages read by OCR": {
+   "all": 0.0,
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": 0.0
+  },
+  "words a page (median)": {
+   "all": 238,
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": 238
+  },
+  "under 30 words a page": {
+   "all": 0.0,
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": 0.0
+  },
+  "characters not converted": {
+   "all": 2.1,
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": 2.1
+  },
+  "no subject": {
+   "all": 0.0,
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": 0.0
+  },
+  "no order number": {
+   "all": 0.5,
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": 0.5
+  },
+  "no order kind": {
+   "all": 0.5,
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": 0.5
+  },
+  "no issue date": {
+   "all": 2.6,
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": 2.6
+  },
+  "no GR code": {
+   "all": 1.0,
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": 1.0
+  },
+  "no issue date, nor the portal's": {
+   "all": 0.0,
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": 0.0
+  },
+  "no decision section": {
+   "all": 0.5,
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": 0.5
+  },
+  "no masthead section": {
+   "all": 0.5,
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": 0.5
+  },
+  "no signature section": {
+   "all": 0.5,
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": 0.5
+  },
+  "a section found without its heading": {
+   "all": 2.6,
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": 2.6
+  },
+  "with tables": {
+   "all": 17.9,
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": 17.9
+  },
+  "a table cell spilling": {
+   "all": 0.0,
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": 0.0
+  },
+  "a scan's table not kept": {
+   "all": 0.0,
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": 0.0
+  },
+  "flagged: a sentence cut in two": {
+   "all": 9.2,
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": 9.2
+  },
+  "flagged: a table to check": {
+   "all": 2.1,
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": 2.1
+  },
+  "flagged: list lines read as one paragraph": {
+   "all": 1.0,
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": 1.0
+  },
+  "flagged: suspect characters": {
+   "all": 5.1,
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": 5.1
+  },
+  "issue date = portal's date (of those read)": {
+   "all": 100.0,
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": 100.0
+  },
+  "GR code = portal's code (of those read)": {
+   "all": null,
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": null
+  }
+ },
+ "tallies": {
+  "GRs": {
+   "all": null,
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": null
+  },
+  "scans (a page with no text layer)": {
+   "all": [
+    0,
+    195
+   ],
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": [
+    0,
+    195
+   ]
+  },
+  "legacy font or hidden text, read by OCR": {
+   "all": [
+    0,
+    195
+   ],
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": [
+    0,
+    195
+   ]
+  },
+  "pages read by OCR": {
+   "all": [
+    0,
+    556
+   ],
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": [
+    0,
+    556
+   ]
+  },
+  "words a page (median)": {
+   "all": null,
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": null
+  },
+  "under 30 words a page": {
+   "all": [
+    0,
+    195
+   ],
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": [
+    0,
+    195
+   ]
+  },
+  "characters not converted": {
+   "all": [
+    4,
+    195
+   ],
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": [
+    4,
+    195
+   ]
+  },
+  "no subject": {
+   "all": [
+    0,
+    195
+   ],
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": [
+    0,
+    195
+   ]
+  },
+  "no order number": {
+   "all": [
+    1,
+    195
+   ],
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": [
+    1,
+    195
+   ]
+  },
+  "no order kind": {
+   "all": [
+    1,
+    195
+   ],
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": [
+    1,
+    195
+   ]
+  },
+  "no issue date": {
+   "all": [
+    5,
+    195
+   ],
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": [
+    5,
+    195
+   ]
+  },
+  "no GR code": {
+   "all": [
+    2,
+    195
+   ],
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": [
+    2,
+    195
+   ]
+  },
+  "no issue date, nor the portal's": {
+   "all": [
+    0,
+    195
+   ],
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": [
+    0,
+    195
+   ]
+  },
+  "no decision section": {
+   "all": [
+    1,
+    195
+   ],
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": [
+    1,
+    195
+   ]
+  },
+  "no masthead section": {
+   "all": [
+    1,
+    195
+   ],
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": [
+    1,
+    195
+   ]
+  },
+  "no signature section": {
+   "all": [
+    1,
+    195
+   ],
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": [
+    1,
+    195
+   ]
+  },
+  "a section found without its heading": {
+   "all": [
+    5,
+    195
+   ],
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": [
+    5,
+    195
+   ]
+  },
+  "with tables": {
+   "all": [
+    35,
+    195
+   ],
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": [
+    35,
+    195
+   ]
+  },
+  "a table cell spilling": {
+   "all": [
+    0,
+    195
+   ],
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": [
+    0,
+    195
+   ]
+  },
+  "a scan's table not kept": {
+   "all": [
+    0,
+    195
+   ],
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": [
+    0,
+    195
+   ]
+  },
+  "flagged: a sentence cut in two": {
+   "all": [
+    18,
+    195
+   ],
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": [
+    18,
+    195
+   ]
+  },
+  "flagged: a table to check": {
+   "all": [
+    4,
+    195
+   ],
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": [
+    4,
+    195
+   ]
+  },
+  "flagged: list lines read as one paragraph": {
+   "all": [
+    2,
+    195
+   ],
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": [
+    2,
+    195
+   ]
+  },
+  "flagged: suspect characters": {
+   "all": [
+    10,
+    195
+   ],
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": [
+    10,
+    195
+   ]
+  },
+  "issue date = portal's date (of those read)": {
+   "all": [
+    190,
+    190
+   ],
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": [
+    190,
+    190
+   ]
+  },
+  "GR code = portal's code (of those read)": {
+   "all": [
+    0,
+    0
+   ],
+   "before 2010": null,
+   "2010-2019": null,
+   "from 2020": [
+    0,
+    0
+   ]
+  }
+ },
+ "issues": {
+  "core:block_unfinished": {
+   "step": "block_check",
+   "severity": "info",
+   "issues": 70,
+   "share": 9.2,
+   "grs": 18
+  },
+  "core:section_inferred": {
+   "step": "role_check",
+   "severity": "info",
+   "issues": 5,
+   "share": 2.6,
+   "grs": 5
+  },
+  "unipdf:no_converter": {
+   "step": "text",
+   "severity": "warning",
+   "issues": 26,
+   "share": 2.1,
+   "grs": 4
+  },
+  "core:text_suspect": {
+   "step": "text_check",
+   "severity": "info/warning",
+   "issues": 33,
+   "share": 5.1,
+   "grs": 10
+  },
+  "core:role_missing": {
+   "step": "role_check",
+   "severity": "warning",
+   "issues": 9,
+   "share": 2.6,
+   "grs": 5
+  },
+  "core:marker_sequence": {
+   "step": "role_check",
+   "severity": "warning",
+   "issues": 3,
+   "share": 1.5,
+   "grs": 3
+  },
+  "core:value_missing": {
+   "step": "role_check",
+   "severity": "warning",
+   "issues": 1,
+   "share": 0.5,
+   "grs": 1
+  },
+  "core:lines_run_together": {
+   "step": "block_check",
+   "severity": "info",
+   "issues": 3,
+   "share": 1.0,
+   "grs": 2
+  },
+  "core:table_review": {
+   "step": "block_check",
+   "severity": "info",
+   "issues": 5,
+   "share": 2.1,
+   "grs": 4
+  },
+  "core:section_missing": {
+   "step": "role_check",
+   "severity": "warning",
+   "issues": 1,
+   "share": 0.5,
+   "grs": 1
+  },
+  "core:table_rows_missing": {
+   "step": "table_check",
+   "severity": "warning",
+   "issues": 3,
+   "share": 1.0,
+   "grs": 2
+  },
+  "core:table_total": {
+   "step": "table_check",
+   "severity": "warning",
+   "issues": 2,
+   "share": 0.5,
+   "grs": 1
+  }
+ }
+}
