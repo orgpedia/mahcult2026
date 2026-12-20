@@ -2,7 +2,7 @@
  "dept": "mahcult2026",
  "grs": 195,
  "set_aside": 0,
- "date": "2026-12-15",
+ "date": "2026-12-20",
  "run": {
   "listed": 195,
   "to_read": 195,
@@ -489,6 +489,13 @@
    "issues": 5,
    "share": 2.6,
    "grs": 5
+  },
+  "core:split_disagrees": {
+   "step": "main_text",
+   "severity": "info",
+   "issues": 3,
+   "share": 1.5,
+   "grs": 3
   },
   "unipdf:no_converter": {
    "step": "text",
